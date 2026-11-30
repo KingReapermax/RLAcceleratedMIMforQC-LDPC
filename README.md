@@ -40,4 +40,6 @@ Evaluated on 13 held-out QC-LDPC test codes under a 40,000-decoder-call budget (
 │   └── figures/            # Saved convergence figures
 ├── data/                   # QC-LDPC datasets (.pkl) and summary CSV
 ├── models/                 # Saved DQN policy checkpoint (.zip)
-└── logs/                   # Training monitor logs (.csv)
+├── logs/                   # Training monitor logs (.csv)
+└── docs/
+    └── ugp2_report.pdf     # A report on the whole project, including the idea and working behind it
