@@ -43,3 +43,11 @@ Evaluated on 13 held-out QC-LDPC test codes under a 40,000-decoder-call budget (
 ├── logs/                   # Training monitor logs (.csv)
 └── docs/
     └── ugp2_report.pdf     # A report on the whole project, including the idea and working behind it
+
+```
+
+## Setup & Usage
+
+1. Create a Python 3.11 environment and install dependencies (`numpy`, `scipy`, `gymnasium`, `stable-baselines3`, `ldpc`, `matplotlib`, `pandas`, `jupyter`).
+2. Inspect and run `notebooks/benchmark.ipynb` to evaluate `models/dqn_rl_mim_qc_policy.zip` against `src/regular_mim.py` on the test split in `data/`.
+3. Use `helper/build_qc_ldpc.ipynb` to generate or filter new QC-LDPC instances.
